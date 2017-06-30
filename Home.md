@@ -47,3 +47,17 @@ D tour 的翻译工作正在进行中，欢迎有兴趣的朋友加入翻译工�
         * template-meta-programming
         * bit-manipulation
         * unicode
+    * multithreading
+        * thread-local-storage
+        * message-passing
+        * synchronization-sharing
+        * std-parallelism
+        * fibers
+    * vibed
+        * vibe-d-web-framework
+        * basics-asynchronous-i-o
+        * web-server
+        * diet-templates
+        * json-rest-interface
+        * database-connectivity
+        * deploy-on-heroku
