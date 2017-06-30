@@ -30,3 +30,20 @@ D tour 的翻译工作正在进行中，欢迎有兴趣的朋友加入翻译工�
         * delegates（完成，by 渡世白玉）
         * exceptions
         * further-reading
+    * gems
+        * uniform-function-call-syntax-ufcs
+        * scope-guards
+        * range-algorithms
+        * unittesting
+        * string-mixins
+        * compile-time-function-evaluation-ctfe
+        * functional-programming
+        * contract-programming
+        * subtyping
+        * attributes
+        * opdispatch-opapply
+        * documentation
+        * traits
+        * template-meta-programming
+        * bit-manipulation
+        * unicode
