@@ -16,17 +16,17 @@ D tour 的翻译工作正在进行中，欢迎有兴趣的朋友加入翻译工�
         * type-qualifiers（完成）
         * controlling-flow（完成）
         * functions（翻译中）
-        * structs（未开始）
-        * arrays（未开始）
-        * slices（未开始）
-        * alias-strings（未开始）
-        * loops（未开始）
-        * foreach（未开始）
+        * struct
+        * arrays
+        * slices
+        * alias-strings
+        * loops
+        * foreach
         * ranges（完成，by 渡世白玉）
-        * associative-arrays（未开始）
-        * classes（未开始）
-        * interfaces（未开始）
-        * templates（未开始）
+        * associative-arrays
+        * classes
+        * interfaces
+        * templates
         * delegates（完成，by 渡世白玉）
-        * exceptions（未开始）
-        * further-reading（未开始）
+        * exceptions
+        * further-reading
