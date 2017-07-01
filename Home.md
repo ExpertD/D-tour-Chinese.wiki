@@ -8,32 +8,32 @@ D tour 的翻译工作正在进行中，欢迎有兴趣的朋友加入翻译工�
 
 目前的翻译进度（章节未标记为 *完成* ， *翻译中* 或者 *已认领* 表示它的翻译工作尚未开始）：
  * D tour
-    * welcome（完成）
-        * welcome-to-d（完成）
-        * languages（完成）
-        * install-d-locally（完成）
-        * run-d-program-locally（完成）
-    * basics （翻译中）
-        * imports-and-modules（完成）
-        * basic-types（完成）
-        * memory（完成）
-        * type-qualifiers（完成）
-        * controlling-flow（完成）
-        * functions（完成）
-        * struct（完成，by TechCiel）
-        * arrays（翻译中）
-        * slices（完成，by viile）
-        * alias-strings
-        * loops
-        * foreach
-        * ranges（完成，by 渡世白玉）
-        * associative-arrays
-        * classes（完成，by TechCiel）
-        * interfaces
-        * templates
-        * delegates（完成，by 渡世白玉）
-        * exceptions
-        * further-reading
+    * [欢迎](https://github.com/ExpertD/D-tour-Chinese/tree/master/welcome)（完成）
+        * [欢迎](https://github.com/ExpertD/D-tour-Chinese/blob/master/welcome/welcome-to-d.md)（完成）
+        * [选择您的语言](https://github.com/ExpertD/D-tour-Chinese/blob/master/welcome/languages.md)（完成）
+        * [在本地安装 D](https://github.com/ExpertD/D-tour-Chinese/blob/master/welcome/install-d-locally.md)（完成）
+        * [在本地运行 D 程序](https://github.com/ExpertD/D-tour-Chinese/blob/master/welcome/run-d-program-locally.md)（完成）
+    * [D 语言基础](https://github.com/ExpertD/D-tour-Chinese/tree/master/basics) （翻译中）
+        * [导入与模块](https://github.com/ExpertD/D-tour-Chinese/tree/master/basics/imports-and-modules.md)（完成）
+        * [基本类型](https://github.com/ExpertD/D-tour-Chinese/tree/master/basics/basic-types.md)（完成）
+        * [内存管理](https://github.com/ExpertD/D-tour-Chinese/tree/master/basics/memory.md)（完成）
+        * [可变性](https://github.com/ExpertD/D-tour-Chinese/tree/master/basics/type-qualifiers.md)（完成）
+        * [流程控制](https://github.com/ExpertD/D-tour-Chinese/tree/master/basics/controlling-flow.md)（完成）
+        * [函数](https://github.com/ExpertD/D-tour-Chinese/tree/master/basics/functions.md)（完成）
+        * [结构体](https://github.com/ExpertD/D-tour-Chinese/tree/master/basics/struct.md)（完成，by TechCiel）
+        * [数组](https://github.com/ExpertD/D-tour-Chinese/tree/master/basics/arrays.md)（翻译中）
+        * [切片](https://github.com/ExpertD/D-tour-Chinese/tree/master/basics/slices.md)（完成，by viile）
+        * [别名 & 字符串](https://github.com/ExpertD/D-tour-Chinese/tree/master/basics/alias-strings.md)
+        * [循环](https://github.com/ExpertD/D-tour-Chinese/tree/master/basics/loops.md)
+        * [Foreach](https://github.com/ExpertD/D-tour-Chinese/tree/master/basics/foreach.md)
+        * [范围](https://github.com/ExpertD/D-tour-Chinese/tree/master/basics/ranges.md)（翻译中，by 渡世白玉）
+        * [关联数组](https://github.com/ExpertD/D-tour-Chinese/tree/master/basics/associative-arrays.md)
+        * [类](https://github.com/ExpertD/D-tour-Chinese/tree/master/basics/classes.md)（完成，by TechCiel）
+        * [接口](https://github.com/ExpertD/D-tour-Chinese/tree/master/basics/interfaces.md)
+        * [模板](https://github.com/ExpertD/D-tour-Chinese/tree/master/basics/templates.md)
+        * [委托](https://github.com/ExpertD/D-tour-Chinese/tree/master/basics/delegates.md)（完成，by 渡世白玉）
+        * [异常处理](https://github.com/ExpertD/D-tour-Chinese/tree/master/basics/exceptions.md)
+        * [拓展阅读](https://github.com/ExpertD/D-tour-Chinese/tree/master/basics/further-reading.md)
     * gems
         * uniform-function-call-syntax-ufcs
         * scope-guards
