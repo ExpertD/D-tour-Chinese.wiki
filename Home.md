@@ -20,15 +20,15 @@ D tour 的翻译工作正在进行中，欢迎有兴趣的朋友加入翻译工�
         * type-qualifiers（完成）
         * controlling-flow（完成）
         * functions（完成）
-        * struct（已认领，by TechCiel）
+        * struct（完成，by TechCiel）
         * arrays（翻译中）
-        * slices（已认领，by viile）
+        * slices（完成，by viile）
         * alias-strings
         * loops
         * foreach
         * ranges（完成，by 渡世白玉）
         * associative-arrays
-        * classes（已认领，by TechCiel）
+        * classes（完成，by TechCiel）
         * interfaces
         * templates
         * delegates（完成，by 渡世白玉）
