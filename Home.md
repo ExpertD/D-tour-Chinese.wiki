@@ -22,7 +22,7 @@ D tour 的翻译工作正在进行中，欢迎有兴趣的朋友加入翻译工�
         * functions（完成）
         * struct（已认领，by TechCiel）
         * arrays（翻译中）
-        * slices
+        * slices（已认领，by viile）
         * alias-strings
         * loops
         * foreach
