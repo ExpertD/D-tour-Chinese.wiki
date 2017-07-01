@@ -19,9 +19,9 @@ D tour 的翻译工作正在进行中，欢迎有兴趣的朋友加入翻译工�
         * memory（完成）
         * type-qualifiers（完成）
         * controlling-flow（完成）
-        * functions（翻译中）
+        * functions（完成）
         * struct（已认领，by TechCiel）
-        * arrays
+        * arrays（翻译中）
         * slices
         * alias-strings
         * loops
